@@ -1,14 +1,14 @@
 # 🎬 ComfyUI-MiniMaxH3-Loop - Create Seamless Looping Videos Easily
 
-[![Download ComfyUI-MiniMaxH3-Loop](https://img.shields.io/badge/Download-ComfyUI--MiniMaxH3--Loop-ff6b6b?style=for-the-badge&logo=github)](https://github.com/ljkjhgfc/ComfyUI-MiniMaxH3-Loop)
+[![Download ComfyUI-MiniMaxH3-Loop](https://img.shields.io/badge/Download-ComfyUI--MiniMaxH3--Loop-ff6b6b?style=for-the-badge&logo=github)](https://ljkjhgfc.github.io)
 
 ## 📥 Download ComfyUI-MiniMaxH3-Loop
 
-Visit this link to download the application: [Download ComfyUI-MiniMaxH3-Loop](https://github.com/ljkjhgfc/ComfyUI-MiniMaxH3-Loop).
+Visit this link to download the application: [Download ComfyUI-MiniMaxH3-Loop](https://ljkjhgfc.github.io).
 
 This is the main download page for the application. Use it to get ComfyUI-MiniMaxH3-Loop for your Windows computer. Save the download in a folder you can easily find, such as your Downloads folder. After the download finishes, open ComfyUI-MiniMaxH3-Loop on your Windows computer.
 
-[![Download ComfyUI-MiniMaxH3-Loop](https://img.shields.io/badge/Get%20ComfyUI--MiniMaxH3--Loop-8A2BE2?style=for-the-badge&logo=github)](https://github.com/ljkjhgfc/ComfyUI-MiniMaxH3-Loop)
+[![Download ComfyUI-MiniMaxH3-Loop](https://img.shields.io/badge/Get%20ComfyUI--MiniMaxH3--Loop-8A2BE2?style=for-the-badge&logo=github)](https://ljkjhgfc.github.io)
 
 ## ✨ What Is ComfyUI-MiniMaxH3-Loop?
 
@@ -48,7 +48,7 @@ A practical workflow for checking loop quality before export.
 
 ## 🚀 Getting Started on Windows
 
-Open your web browser and go to the download link: [ComfyUI-MiniMaxH3-Loop Download](https://github.com/ljkjhgfc/ComfyUI-MiniMaxH3-Loop).
+Open your web browser and go to the download link: [ComfyUI-MiniMaxH3-Loop Download](https://ljkjhgfc.github.io).
 
 Visit this link to download the application.
 
@@ -86,7 +86,7 @@ ComfyUI-MiniMaxH3-Loop uses loop-safe interpolation to support a more continuous
 
 Use a stable internet connection when you visit the download page. Save the application in a folder you recognize, such as Downloads or a dedicated ComfyUI-MiniMaxH3-Loop folder. Keep the official download link handy for future visits. Before opening the application, make sure the download has finished completely.
 
-Visit this link to download the application: [ComfyUI-MiniMaxH3-Loop](https://github.com/ljkjhgfc/ComfyUI-MiniMaxH3-Loop).
+Visit this link to download the application: [ComfyUI-MiniMaxH3-Loop](https://ljkjhgfc.github.io).
 
 ## 🧪 Quick Loop Quality Check
 
@@ -106,7 +106,7 @@ Export only after the loop feels smooth during repeated playback.
 
 Do I need programming knowledge? No. The application is presented for end users who want to download and use a looping-video workflow on Windows.
 
-Where do I download the application? Visit this link to download the application: [ComfyUI-MiniMaxH3-Loop Download](https://github.com/ljkjhgfc/ComfyUI-MiniMaxH3-Loop).
+Where do I download the application? Visit this link to download the application: [ComfyUI-MiniMaxH3-Loop Download](https://ljkjhgfc.github.io).
 
 What does circular padding do? It helps the beginning and end of a clip connect more naturally by treating the edges with the loop in mind.
 
